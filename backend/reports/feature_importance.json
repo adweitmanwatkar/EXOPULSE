@@ -1,0 +1,150 @@
+{
+  "method": "permutation importance on the held-out test split",
+  "metric": "roc_auc",
+  "baseline_score": 0.75385,
+  "repeats": 10,
+  "seed": 42,
+  "note": "Importance is the mean drop in test score when one feature is shuffled. With a small test set it is noisy and describes this dataset, not a physical law.",
+  "features": [
+    {
+      "name": "shape_v",
+      "label": "V-shape score",
+      "importance_mean": 0.01744,
+      "importance_std": 0.01393,
+      "rank": 1
+    },
+    {
+      "name": "ls_power",
+      "label": "Lomb-Scargle power",
+      "importance_mean": 0.01538,
+      "importance_std": 0.02281,
+      "rank": 2
+    },
+    {
+      "name": "bls_depth_ppm",
+      "label": "BLS depth",
+      "importance_mean": 0.01179,
+      "importance_std": 0.00968,
+      "rank": 3
+    },
+    {
+      "name": "bls_snr",
+      "label": "BLS S/N",
+      "importance_mean": 0.00667,
+      "importance_std": 0.00346,
+      "rank": 4
+    },
+    {
+      "name": "n_transit_events",
+      "label": "Transit events",
+      "importance_mean": 0.00462,
+      "importance_std": 0.0051,
+      "rank": 5
+    },
+    {
+      "name": "secondary_depth_ratio",
+      "label": "Secondary depth ratio",
+      "importance_mean": 0.00462,
+      "importance_std": 0.00449,
+      "rank": 6
+    },
+    {
+      "name": "transit_snr",
+      "label": "Transit S/N",
+      "importance_mean": 0.0041,
+      "importance_std": 0.00405,
+      "rank": 7
+    },
+    {
+      "name": "detrended_noise_ppm",
+      "label": "Noise sigma",
+      "importance_mean": 0.0041,
+      "importance_std": 0.01228,
+      "rank": 8
+    },
+    {
+      "name": "duty_cycle",
+      "label": "Duty cycle",
+      "importance_mean": 0.00359,
+      "importance_std": 0.01303,
+      "rank": 9
+    },
+    {
+      "name": "flat_bottom_ratio",
+      "label": "Flat-bottom ratio",
+      "importance_mean": 0.00308,
+      "importance_std": 0.01907,
+      "rank": 10
+    },
+    {
+      "name": "flux_variance_ppm",
+      "label": "Flux variance",
+      "importance_mean": 0.00308,
+      "importance_std": 0.00692,
+      "rank": 11
+    },
+    {
+      "name": "transit_duration_hours",
+      "label": "Measured duration",
+      "importance_mean": 0.00256,
+      "importance_std": 0.0133,
+      "rank": 12
+    },
+    {
+      "name": "shape_symmetry",
+      "label": "Asymmetry",
+      "importance_mean": -0.00154,
+      "importance_std": 0.00543,
+      "rank": 13
+    },
+    {
+      "name": "stellar_variability_ppm",
+      "label": "Stellar variability",
+      "importance_mean": -0.00154,
+      "importance_std": 0.00346,
+      "rank": 14
+    },
+    {
+      "name": "transit_depth_ppm",
+      "label": "Phase-folded depth",
+      "importance_mean": -0.00308,
+      "importance_std": 0.00432,
+      "rank": 15
+    },
+    {
+      "name": "odd_even_sigma",
+      "label": "Odd/even mismatch",
+      "importance_mean": -0.00564,
+      "importance_std": 0.01312,
+      "rank": 16
+    },
+    {
+      "name": "ls_period_days",
+      "label": "Lomb-Scargle period",
+      "importance_mean": -0.00718,
+      "importance_std": 0.01552,
+      "rank": 17
+    },
+    {
+      "name": "bls_duration_hours",
+      "label": "BLS duration",
+      "importance_mean": -0.01077,
+      "importance_std": 0.02895,
+      "rank": 18
+    },
+    {
+      "name": "bls_period_days",
+      "label": "BLS period",
+      "importance_mean": -0.01795,
+      "importance_std": 0.01415,
+      "rank": 19
+    },
+    {
+      "name": "red_noise_ratio",
+      "label": "Red-noise ratio",
+      "importance_mean": -0.03949,
+      "importance_std": 0.01777,
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "model_name": "exopulse-hybrid-cnn",
+  "model_version": "2.0.0",
+  "trained_at": "2026-12-19T12:41:02.507246+00:00",
+  "data_file": "data\\processed\\dataset.npz",
+  "preprocessing_version": "exopulse-2.0",
+  "dataset": {
+    "n_samples": 70,
+    "n_targets": 70,
+    "class_counts": {
+      "planet_candidate": 35,
+      "false_positive": 35
+    },
+    "imbalance_ratio": 1.0,
+    "class_weights_used": {
+      "0": 0.94,
+      "1": 1.0681818181818181
+    }
+  },
+  "splits": {
+    "grouped_by": "target_id",
+    "n_train": 47,
+    "n_validation": 9,
+    "n_test": 14,
+    "n_train_targets": 47,
+    "n_validation_targets": 9,
+    "n_test_targets": 14,
+    "train_class_counts": {
+      "false_positive": 25,
+      "planet_candidate": 22
+    },
+    "validation_class_counts": {
+      "false_positive": 3,
+      "planet_candidate": 6
+    },
+    "test_class_counts": {
+      "false_positive": 7,
+      "planet_candidate": 7
+    },
+    "test_targets": [
+      "KIC002012722",
+      "KIC003962357",
+      "KIC004056616",
+      "KIC005090937",
+      "KIC005357901",
+      "KIC005397166",
+      "KIC006233903",
+      "KIC006628237",
+      "KIC007663691",
+      "KIC007831264",
+      "KIC009411412",
+      "KIC009821078",
+      "KIC010219288",
+      "KIC011853905"
+    ]
+  },
+  "decision": {
+    "threshold_default": 0.5,
+    "threshold_optimized": 0.49,
+    "threshold_used": 0.49,
+    "chosen_on": "validation F1",
+    "validation_f1_at_threshold": 0.83333,
+    "temperature": 4.999972084192529,
+    "calibration_method": "temperature scaling fitted on validation log-loss"
+  },
+  "train_metrics": {
+    "threshold": 0.49,
+    "accuracy": 0.5957446808510638,
+    "balanced_accuracy": 0.62,
+    "precision": 0.5365853658536586,
+    "recall": 1.0,
+    "specificity": 0.24,
+    "f1": 0.6984126984126984,
+    "roc_auc": 0.7763636363636364,
+    "pr_auc": 0.7664618526611583,
+    "confusion_matrix": [
+      [
+        6,
+        19
+      ],
+      [
+        0,
+        22
+      ]
+    ],
+    "n": 47,
+    "class_counts": {
+      "false_positive": 25,
+      "planet_candidate": 22
+    }
+  },
+  "validation_metrics": {
+    "threshold": 0.49,
+    "accuracy": 0.7777777777777778,
+    "balanced_accuracy": 0.75,
+    "precision": 0.8333333333333334,
+    "recall": 0.8333333333333334,
+    "specificity": 0.6666666666666666,
+    "f1": 0.8333333333333334,
+    "roc_auc": 0.7222222222222223,
+    "pr_auc": 0.8833333333333333,
+    "confusion_matrix": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "n": 9,
+    "class_counts": {
+      "false_positive": 3,
+      "planet_candidate": 6
+    }
+  },
+  "test_metrics": {
+    "threshold": 0.49,
+    "accuracy": 0.5714285714285714,
+    "balanced_accuracy": 0.5714285714285714,
+    "precision": 0.5384615384615384,
+    "recall": 1.0,
+    "specificity": 0.14285714285714285,
+    "f1": 0.7,
+    "roc_auc": 0.6326530612244898,
+    "pr_auc": 0.7014739229024942,
+    "confusion_matrix": [
+      [
+        1,
+        6
+      ],
+      [
+        0,
+        7
+      ]
+    ],
+    "n": 14,
+    "class_counts": {
+      "false_positive": 7,
+      "planet_candidate": 7
+    },
+    "roc": {
+      "fpr": [
+        0.0,
+        0.0,
+        0.0,
+        0.285714,
+        0.285714,
+        0.428571,
+        0.428571,
+        0.571429,
+        0.571429,
+        0.714286,
+        0.714286,
+        1.0
+      ],
+      "tpr": [
+        0.0,
+        0.142857,
+        0.285714,
+        0.285714,
+        0.428571,
+        0.428571,
+        0.571429,
+        0.571429,
+        0.857143,
+        0.857143,
+        1.0,
+        1.0
+      ],
+      "thresholds": [
+        Infinity,
+        0.506661,
+        0.50077,
+        0.499122,
+        0.498862,
+        0.4974,
+        0.497095,
+        0.49693,
+        0.496543,
+        0.493618,
+        0.492899,
+        0.481042
+      ]
+    },
+    "pr": {
+      "recall": [
+        0.0,
+        0.142857,
+        0.285714,
+        0.285714,
+        0.285714,
+        0.428571,
+        0.428571,
+        0.571429,
+        0.571429,
+        0.714286,
+        0.857143,
+        0.857143,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "precision": [
+        1.0,
+        1.0,
+        0.5,
+        0.666667,
+        1.0,
+        0.6,
+        0.5,
+        0.5,
+        0.571429,
+        0.555556,
+        0.545455,
+        0.6,
+        0.538462,
+        0.5,
+        0.583333
+      ],
+      "thresholds": [
+        1.0,
+        0.506661,
+        0.499122,
+        0.500151,
+        0.50077,
+        0.498862,
+        0.4974,
+        0.49693,
+        0.497095,
+        0.496866,
+        0.493618,
+        0.496543,
+        0.490906,
+        0.481042,
+        0.492899
+      ]
+    },
+    "calibration": {
+      "bins": [
+        {
+          "mean_predicted": 0.49466,
+          "fraction_positive": 0.45455
+        },
+        {
+          "mean_predicted": 0.50253,
+          "fraction_positive": 0.66667
+        }
+      ],
+      "ece": 0.06669,
+      "mce": 0.16414,
+      "brier": 0.24786
+    },
+    "threshold_sweep": [
+      {
+        "threshold": 0.05,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      {
+        "threshold": 0.1,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      {
+        "threshold": 0.15,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      {
+        "threshold": 0.2,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      {
+        "threshold": 0.25,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      {
+        "threshold": 0.3,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      {
+        "threshold": 0.35,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      {
+        "threshold": 0.4,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      {
+        "threshold": 0.45,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667
+      },
+      {
+        "threshold": 0.5,
+        "accuracy": 0.5714,
+        "precision": 0.6667,
+        "recall": 0.2857,
+        "f1": 0.4
+      },
+      {
+        "threshold": 0.55,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 0.6,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 0.65,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 0.7,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 0.75,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 0.8,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 0.85,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 0.9,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "threshold": 0.95,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ],
+    "error_analysis": {
+      "false_positives": [
+        {
+          "target_id": "KIC009821078",
+          "y_true": 0,
+          "probability": 0.50015
+        },
+        {
+          "target_id": "KIC006628237",
+          "y_true": 0,
+          "probability": 0.49912
+        },
+        {
+          "target_id": "KIC010219288",
+          "y_true": 0,
+          "probability": 0.4974
+        },
+        {
+          "target_id": "KIC005090937",
+          "y_true": 0,
+          "probability": 0.49693
+        },
+        {
+          "target_id": "KIC005397166",
+          "y_true": 0,
+          "probability": 0.49362
+        },
+        {
+          "target_id": "KIC002012722",
+          "y_true": 0,
+          "probability": 0.49091
+        }
+      ],
+      "false_negatives": [],
+      "n_false_positives": 6,
+      "n_false_negatives": 0
+    },
+    "at_default_threshold": {
+      "threshold": 0.5,
+      "accuracy": 0.5714285714285714,
+      "balanced_accuracy": 0.5714285714285714,
+      "precision": 0.6666666666666666,
+      "recall": 0.2857142857142857,
+      "specificity": 0.8571428571428571,
+      "f1": 0.4,
+      "roc_auc": 0.6326530612244898,
+      "pr_auc": 0.7014739229024942,
+      "confusion_matrix": [
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "n": 14,
+      "class_counts": {
+        "false_positive": 7,
+        "planet_candidate": 7
+      }
+    }
+  },
+  "feature_importance": [
+    {
+      "name": "ls_period_days",
+      "label": "Lomb-Scargle period",
+      "importance_mean": 0.03469,
+      "importance_std": 0.04199,
+      "rank": 1
+    },
+    {
+      "name": "bls_duration_hours",
+      "label": "BLS duration",
+      "importance_mean": 0.01837,
+      "importance_std": 0.02957,
+      "rank": 2
+    },
+    {
+      "name": "secondary_depth_ratio",
+      "label": "Secondary depth ratio",
+      "importance_mean": 0.01837,
+      "importance_std": 0.03528,
+      "rank": 3
+    },
+    {
+      "name": "flux_variance_ppm",
+      "label": "Flux variance",
+      "importance_mean": 0.00816,
+      "importance_std": 0.05109,
+      "rank": 4
+    },
+    {
+      "name": "n_transit_events",
+      "label": "Transit events",
+      "importance_mean": 0.00612,
+      "importance_std": 0.04619,
+      "rank": 5
+    },
+    {
+      "name": "shape_symmetry",
+      "label": "Asymmetry",
+      "importance_mean": 0.00204,
+      "importance_std": 0.03902,
+      "rank": 6
+    },
+    {
+      "name": "bls_depth_ppm",
+      "label": "BLS depth",
+      "importance_mean": -0.00408,
+      "importance_std": 0.04388,
+      "rank": 7
+    },
+    {
+      "name": "duty_cycle",
+      "label": "Duty cycle",
+      "importance_mean": -0.00408,
+      "importance_std": 0.06439,
+      "rank": 8
+    },
+    {
+      "name": "bls_period_days",
+      "label": "BLS period",
+      "importance_mean": -0.00612,
+      "importance_std": 0.02162,
+      "rank": 9
+    },
+    {
+      "name": "transit_snr",
+      "label": "Transit S/N",
+      "importance_mean": -0.00816,
+      "importance_std": 0.0322,
+      "rank": 10
+    },
+    {
+      "name": "transit_depth_ppm",
+      "label": "Phase-folded depth",
+      "importance_mean": -0.01429,
+      "importance_std": 0.03972,
+      "rank": 11
+    },
+    {
+      "name": "bls_snr",
+      "label": "BLS S/N",
+      "importance_mean": -0.01633,
+      "importance_std": 0.03824,
+      "rank": 12
+    },
+    {
+      "name": "transit_duration_hours",
+      "label": "Measured duration",
+      "importance_mean": -0.02857,
+      "importance_std": 0.05199,
+      "rank": 13
+    },
+    {
+      "name": "stellar_variability_ppm",
+      "label": "Stellar variability",
+      "importance_mean": -0.03469,
+      "importance_std": 0.02162,
+      "rank": 14
+    },
+    {
+      "name": "shape_v",
+      "label": "V-shape score",
+      "importance_mean": -0.03878,
+      "importance_std": 0.08132,
+      "rank": 15
+    },
+    {
+      "name": "detrended_noise_ppm",
+      "label": "Noise sigma",
+      "importance_mean": -0.0449,
+      "importance_std": 0.02687,
+      "rank": 16
+    },
+    {
+      "name": "odd_even_sigma",
+      "label": "Odd/even mismatch",
+      "importance_mean": -0.06531,
+      "importance_std": 0.0622,
+      "rank": 17
+    },
+    {
+      "name": "red_noise_ratio",
+      "label": "Red-noise ratio",
+      "importance_mean": -0.07143,
+      "importance_std": 0.05547,
+      "rank": 18
+    },
+    {
+      "name": "ls_power",
+      "label": "Lomb-Scargle power",
+      "importance_mean": -0.08776,
+      "importance_std": 0.0491,
+      "rank": 19
+    },
+    {
+      "name": "flat_bottom_ratio",
+      "label": "Flat-bottom ratio",
+      "importance_mean": -0.09592,
+      "importance_std": 0.0733,
+      "rank": 20
+    }
+  ],
+  "feature_importance_meta": {
+    "method": "permutation importance on the held-out test split",
+    "metric": "roc_auc",
+    "baseline_score": 0.63265,
+    "repeats": 10,
+    "seed": 42,
+    "note": "Importance is the mean drop in test score when one feature is shuffled. With a small test set it is noisy and describes this dataset, not a physical law."
+  },
+  "artifacts": {
+    "model": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\models\\exopulse_hybrid_cnn.keras",
+    "metadata": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\models\\model_metadata.json",
+    "training_history": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\reports\\training_history.json",
+    "feature_importance": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\reports\\feature_importance.json"
+  },
+  "history_summary": {
+    "epochs_run": 13,
+    "best_epoch": 3,
+    "final_loss": 0.34255385398864746,
+    "final_val_loss": 0.7696645259857178
+  },
+  "accuracy": 0.5714285714285714,
+  "precision": 0.5384615384615384,
+  "recall": 1.0,
+  "f1": 0.7,
+  "roc_auc": 0.6326530612244898,
+  "confusion_matrix": [
+    [
+      1,
+      6
+    ],
+    [
+      0,
+      7
+    ]
+  ],
+  "n_test": 14,
+  "n_train": 47,
+  "n_validation": 9,
+  "n_samples": 70,
+  "n_targets": 70,
+  "train_seconds": 36.72,
+  "total_seconds": 220.45,
+  "group_split": "target_id"
+}

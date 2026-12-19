@@ -1,0 +1,174 @@
+{
+  "name": "EXOPULSE Kepler KOI light-curve dataset",
+  "created_at": "2026-12-19T13:38:25.144357+00:00",
+  "source_catalog": "NASA Exoplanet Archive, cumulative KOI table",
+  "source_table": "cumulative",
+  "tap_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "light_curve_source": "NASA MAST Kepler long-cadence FITS (PDCSAP_FLUX)",
+  "mast_url": "https://archive.stsci.edu/missions/kepler/lightcurves",
+  "label_mapping": {
+    "CONFIRMED": 1,
+    "FALSE POSITIVE": 0
+  },
+  "label_level": "target star (all windows from one target share its label and split)",
+  "selection": "Targets were selected from the NASA Exoplanet Archive cumulative KOI table. Hosts with mixed dispositions (for example both a confirmed planet and a false positive) or CANDIDATE entries were excluded. Selection kept KOIs with 0.5 <= koi_period <= 15 days, koi_model_snr >= 15 and koi_depth >= 100 ppm, then sampled deterministically with a fixed seed. CONFIRMED = 1, FALSE POSITIVE = 0. Labels describe the target star at catalogue level, not individual transit events.",
+  "selection_filters": {
+    "per_class_requested": 70,
+    "quarters_per_target": 3,
+    "seed": 42
+  },
+  "preprocessing": {
+    "clean": "drop non-finite rows, sort by time, median of duplicate timestamps, median-normalise",
+    "detrend": "two-pass centred rolling median with odd window between 31 and 401 samples",
+    "bls": "astropy BoxLeastSquares on up to 1800 detrended samples, periods 0.4-30 d, durations 0.04-0.2 d",
+    "cnn_input": "phase-fold at BLS period and transit time, 512 bins, out-of-transit median removed, scaled by robust sigma, clipped to +/-8",
+    "feature_vector": [
+      "bls_period_days",
+      "bls_snr",
+      "bls_depth_ppm",
+      "bls_duration_hours",
+      "transit_depth_ppm",
+      "transit_snr",
+      "n_transit_events",
+      "duty_cycle",
+      "secondary_depth_ratio",
+      "odd_even_sigma",
+      "flat_bottom_ratio",
+      "shape_v",
+      "shape_symmetry",
+      "detrended_noise_ppm",
+      "stellar_variability_ppm",
+      "flux_variance_ppm",
+      "red_noise_ratio",
+      "ls_power",
+      "ls_period_days",
+      "transit_duration_hours"
+    ]
+  },
+  "feature_definitions": {
+    "bls_period_days": {
+      "label": "BLS period",
+      "unit": "days",
+      "meaning": "Orbital period of the strongest box-shaped dip found by Box Least Squares."
+    },
+    "bls_snr": {
+      "label": "BLS S/N",
+      "unit": "sigma",
+      "meaning": "Box Least Squares detection statistic, depth divided by its uncertainty."
+    },
+    "bls_depth_ppm": {
+      "label": "BLS depth",
+      "unit": "ppm",
+      "meaning": "Depth of the best box fit relative to the out-of-transit flux."
+    },
+    "bls_duration_hours": {
+      "label": "BLS duration",
+      "unit": "hours",
+      "meaning": "Width of the box fit used at the best BLS period."
+    },
+    "transit_depth_ppm": {
+      "label": "Phase-folded depth",
+      "unit": "ppm",
+      "meaning": "Depth measured from the folded, binned light curve at mid-transit."
+    },
+    "transit_snr": {
+      "label": "Transit S/N",
+      "unit": "sigma",
+      "meaning": "Folded transit depth divided by the noise of the folded bins."
+    },
+    "n_transit_events": {
+      "label": "Transit events",
+      "unit": "count",
+      "meaning": "Number of distinct transit epochs with data at the BLS period."
+    },
+    "duty_cycle": {
+      "label": "Duty cycle",
+      "unit": "fraction",
+      "meaning": "Transit duration divided by orbital period."
+    },
+    "secondary_depth_ratio": {
+      "label": "Secondary depth ratio",
+      "unit": "ratio",
+      "meaning": "Depth near phase 0.5 divided by the primary depth. Eclipsing binaries often have a secondary eclipse."
+    },
+    "odd_even_sigma": {
+      "label": "Odd/even mismatch",
+      "unit": "sigma",
+      "meaning": "Significance of the depth difference between odd and even transits. A large value suggests an eclipsing binary at double the detected period."
+    },
+    "flat_bottom_ratio": {
+      "label": "Flat-bottom ratio",
+      "unit": "ratio",
+      "meaning": "Central depth divided by the deepest point of the folded profile. A flat (U-shaped) transit approaches 1; a V shape is lower."
+    },
+    "shape_v": {
+      "label": "V-shape score",
+      "unit": "ratio",
+      "meaning": "Mean depth near the transit edges divided by the central depth. Larger values describe a more V-shaped dip."
+    },
+    "shape_symmetry": {
+      "label": "Asymmetry",
+      "unit": "ratio",
+      "meaning": "Difference between the left and right halves of the folded dip, divided by depth."
+    },
+    "detrended_noise_ppm": {
+      "label": "Noise sigma",
+      "unit": "ppm",
+      "meaning": "Robust scatter (MAD x 1.4826) of the detrended flux."
+    },
+    "stellar_variability_ppm": {
+      "label": "Stellar variability",
+      "unit": "ppm",
+      "meaning": "Robust scatter of the slow baseline removed by detrending. It tracks starspot and rotation variability."
+    },
+    "flux_variance_ppm": {
+      "label": "Flux variance",
+      "unit": "ppm",
+      "meaning": "Standard deviation of the normalised flux before detrending."
+    },
+    "red_noise_ratio": {
+      "label": "Red-noise ratio",
+      "unit": "ratio",
+      "meaning": "Scatter of 1-hour binned residuals divided by the white-noise expectation. Values above 1 mean correlated noise."
+    },
+    "ls_power": {
+      "label": "Lomb-Scargle power",
+      "unit": "fraction",
+      "meaning": "Peak of the Lomb-Scargle periodogram of the raw normalised flux. Strong periodicity can be rotation or a binary."
+    },
+    "ls_period_days": {
+      "label": "Lomb-Scargle period",
+      "unit": "days",
+      "meaning": "Period at the peak of the Lomb-Scargle periodogram."
+    },
+    "transit_duration_hours": {
+      "label": "Measured duration",
+      "unit": "hours",
+      "meaning": "Full width at half depth of the folded transit profile."
+    }
+  },
+  "summary": {
+    "n_targets": 139,
+    "n_curve_samples": 139,
+    "curve_shape": [
+      512,
+      1
+    ],
+    "feature_shape": [
+      20
+    ],
+    "class_counts": {
+      "planet_candidate": 70,
+      "false_positive": 69
+    },
+    "n_skipped": 0,
+    "seconds_feature_build": 225.8
+  },
+  "skipped": [],
+  "splits": {
+    "n_train_targets": 94,
+    "n_validation_targets": 17,
+    "n_test_targets": 28,
+    "grouped_by": "target_id"
+  }
+}

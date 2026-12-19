@@ -1,0 +1,1122 @@
+{
+  "results": [
+    {
+      "kepid": 4160006,
+      "ok": true,
+      "n_points": 8265,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC004160006.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9278021,
+      "ok": true,
+      "n_points": 5297,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009278021.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5444548,
+      "ok": true,
+      "n_points": 8623,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005444548.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 12506770,
+      "ok": true,
+      "n_points": 9156,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC012506770.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8016211,
+      "ok": true,
+      "n_points": 3443,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008016211.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 12254378,
+      "ok": true,
+      "n_points": 8985,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC012254378.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8142942,
+      "ok": true,
+      "n_points": 8334,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008142942.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9726659,
+      "ok": true,
+      "n_points": 12009,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009726659.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7257373,
+      "ok": true,
+      "n_points": 5403,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007257373.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8081389,
+      "ok": true,
+      "n_points": 5210,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008081389.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10619192,
+      "ok": true,
+      "n_points": 9026,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010619192.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 3869326,
+      "ok": true,
+      "n_points": 4977,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC003869326.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 12008872,
+      "ok": true,
+      "n_points": 8229,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC012008872.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7040629,
+      "ok": true,
+      "n_points": 8922,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007040629.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5438099,
+      "ok": true,
+      "n_points": 11998,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005438099.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7764367,
+      "ok": true,
+      "n_points": 6400,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007764367.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8263746,
+      "ok": true,
+      "n_points": 11586,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008263746.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10483644,
+      "ok": true,
+      "n_points": 9055,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010483644.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11391181,
+      "ok": true,
+      "n_points": 9138,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011391181.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8565266,
+      "ok": true,
+      "n_points": 9092,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008565266.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8095110,
+      "ok": true,
+      "n_points": 6829,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008095110.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9162741,
+      "ok": true,
+      "n_points": 5569,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009162741.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11358392,
+      "ok": true,
+      "n_points": 5225,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011358392.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11337141,
+      "ok": true,
+      "n_points": 9072,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011337141.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7691260,
+      "ok": true,
+      "n_points": 6736,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007691260.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 3861595,
+      "ok": true,
+      "n_points": 5459,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC003861595.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 12353720,
+      "ok": true,
+      "n_points": 5365,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC012353720.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5299459,
+      "ok": true,
+      "n_points": 9097,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005299459.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8176653,
+      "ok": true,
+      "n_points": 5902,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008176653.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10154388,
+      "ok": true,
+      "n_points": 5345,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010154388.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6292162,
+      "ok": true,
+      "n_points": 12162,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006292162.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6949607,
+      "ok": true,
+      "n_points": 8998,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006949607.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6387450,
+      "ok": true,
+      "n_points": 9054,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006387450.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6927629,
+      "ok": true,
+      "n_points": 9154,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006927629.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9956082,
+      "ok": true,
+      "n_points": 9013,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009956082.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6862721,
+      "ok": true,
+      "n_points": 9103,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006862721.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 4247791,
+      "ok": true,
+      "n_points": 5561,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC004247791.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 12257886,
+      "ok": true,
+      "n_points": 9126,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC012257886.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10616679,
+      "ok": true,
+      "n_points": 8808,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010616679.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6205460,
+      "ok": true,
+      "n_points": 5658,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006205460.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 3244792,
+      "ok": true,
+      "n_points": 8096,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC003244792.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7960980,
+      "ok": true,
+      "n_points": 11390,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007960980.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7663691,
+      "ok": true,
+      "n_points": 9115,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007663691.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11963206,
+      "ok": true,
+      "n_points": 9106,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011963206.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9527334,
+      "ok": true,
+      "n_points": 8455,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009527334.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10341787,
+      "ok": true,
+      "n_points": 6091,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010341787.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8197767,
+      "ok": true,
+      "n_points": 8843,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008197767.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11821363,
+      "ok": true,
+      "n_points": 9464,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011821363.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5440651,
+      "ok": true,
+      "n_points": 8581,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005440651.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6685526,
+      "ok": true,
+      "n_points": 8679,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006685526.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7449136,
+      "ok": true,
+      "n_points": 4772,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007449136.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9824805,
+      "ok": true,
+      "n_points": 9023,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009824805.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6859813,
+      "ok": true,
+      "n_points": 5496,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006859813.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10068659,
+      "ok": true,
+      "n_points": 9060,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010068659.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7336754,
+      "ok": true,
+      "n_points": 8699,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007336754.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9285568,
+      "ok": true,
+      "n_points": 12097,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009285568.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8073806,
+      "ok": true,
+      "n_points": 8789,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008073806.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 3115480,
+      "ok": true,
+      "n_points": 8888,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC003115480.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8191672,
+      "ok": true,
+      "n_points": 5596,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008191672.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 3834360,
+      "ok": true,
+      "n_points": 8950,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC003834360.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7672097,
+      "ok": true,
+      "n_points": 9115,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007672097.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5385697,
+      "ok": true,
+      "n_points": 9120,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005385697.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 2696703,
+      "ok": true,
+      "n_points": 5209,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC002696703.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 4844004,
+      "ok": true,
+      "n_points": 9093,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC004844004.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5094751,
+      "ok": true,
+      "n_points": 5338,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005094751.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11509504,
+      "ok": true,
+      "n_points": 9078,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011509504.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 3935914,
+      "ok": true,
+      "n_points": 11475,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC003935914.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5343976,
+      "ok": true,
+      "n_points": 5608,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005343976.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 12469800,
+      "ok": true,
+      "n_points": 8822,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC012469800.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 12062660,
+      "ok": true,
+      "n_points": 11494,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC012062660.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 4037428,
+      "ok": true,
+      "n_points": 5392,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC004037428.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8547140,
+      "ok": true,
+      "n_points": 6989,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008547140.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 4454752,
+      "ok": true,
+      "n_points": 9097,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC004454752.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9757613,
+      "ok": true,
+      "n_points": 9161,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009757613.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8414716,
+      "ok": true,
+      "n_points": 9201,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008414716.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6543674,
+      "ok": true,
+      "n_points": 8548,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006543674.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10122538,
+      "ok": true,
+      "n_points": 10261,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010122538.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10538176,
+      "ok": true,
+      "n_points": 11661,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010538176.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5041569,
+      "ok": true,
+      "n_points": 11697,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005041569.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9025914,
+      "ok": true,
+      "n_points": 11380,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009025914.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5688683,
+      "ok": true,
+      "n_points": 5646,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005688683.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 2012722,
+      "ok": true,
+      "n_points": 5372,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC002012722.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10063044,
+      "ok": true,
+      "n_points": 9025,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010063044.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11403216,
+      "ok": true,
+      "n_points": 12172,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011403216.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 4932442,
+      "ok": true,
+      "n_points": 9014,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC004932442.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9279354,
+      "ok": true,
+      "n_points": 9145,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009279354.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 3847138,
+      "ok": true,
+      "n_points": 8921,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC003847138.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6933567,
+      "ok": true,
+      "n_points": 9099,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006933567.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8378634,
+      "ok": true,
+      "n_points": 9128,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008378634.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10585852,
+      "ok": true,
+      "n_points": 5450,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010585852.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10619142,
+      "ok": true,
+      "n_points": 11275,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010619142.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10136549,
+      "ok": true,
+      "n_points": 5437,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010136549.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6362386,
+      "ok": true,
+      "n_points": 5496,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006362386.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 2440757,
+      "ok": true,
+      "n_points": 9296,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC002440757.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10593759,
+      "ok": true,
+      "n_points": 5597,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010593759.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 3967760,
+      "ok": true,
+      "n_points": 9124,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC003967760.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10189557,
+      "ok": true,
+      "n_points": 8919,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010189557.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 12306699,
+      "ok": true,
+      "n_points": 9100,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC012306699.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11457726,
+      "ok": true,
+      "n_points": 9015,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011457726.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6579806,
+      "ok": true,
+      "n_points": 8332,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006579806.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9963524,
+      "ok": true,
+      "n_points": 8941,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009963524.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5530881,
+      "ok": true,
+      "n_points": 9112,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005530881.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8552540,
+      "ok": true,
+      "n_points": 3026,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008552540.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11074178,
+      "ok": true,
+      "n_points": 8775,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011074178.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5556804,
+      "ok": true,
+      "n_points": 12046,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005556804.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10080248,
+      "ok": true,
+      "n_points": 9158,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010080248.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 4037164,
+      "ok": true,
+      "n_points": 7630,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC004037164.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9597058,
+      "ok": true,
+      "n_points": 5638,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009597058.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10157573,
+      "ok": true,
+      "n_points": 9075,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010157573.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9543302,
+      "ok": true,
+      "n_points": 9022,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009543302.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5428668,
+      "ok": true,
+      "n_points": 11493,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005428668.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8164012,
+      "ok": true,
+      "n_points": 9032,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008164012.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11455484,
+      "ok": true,
+      "n_points": 11496,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011455484.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11244682,
+      "ok": true,
+      "n_points": 9202,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011244682.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 2997455,
+      "ok": true,
+      "n_points": 8618,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC002997455.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 3657758,
+      "ok": true,
+      "n_points": 11990,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC003657758.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11547505,
+      "ok": true,
+      "n_points": 8828,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011547505.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9714358,
+      "ok": true,
+      "n_points": 9264,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009714358.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10873260,
+      "ok": true,
+      "n_points": 8926,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010873260.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 11200767,
+      "ok": true,
+      "n_points": 9078,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC011200767.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 9271752,
+      "ok": true,
+      "n_points": 9111,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009271752.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8036287,
+      "ok": true,
+      "n_points": 6616,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008036287.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7257966,
+      "ok": true,
+      "n_points": 9090,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007257966.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 10330115,
+      "ok": true,
+      "n_points": 8814,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC010330115.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 3734418,
+      "ok": true,
+      "n_points": 8805,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC003734418.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7914906,
+      "ok": true,
+      "n_points": 5519,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007914906.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 6592832,
+      "ok": true,
+      "n_points": 9129,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006592832.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7509886,
+      "ok": true,
+      "n_points": 5604,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007509886.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 5386904,
+      "ok": true,
+      "n_points": 4038,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005386904.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 7045435,
+      "ok": true,
+      "n_points": 8893,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007045435.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 8589731,
+      "ok": true,
+      "n_points": 9165,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC008589731.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 2860114,
+      "ok": true,
+      "n_points": 8666,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC002860114.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 12736658,
+      "ok": true,
+      "n_points": 9061,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC012736658.csv.gz",
+      "files": "cached",
+      "span_days": null
+    },
+    {
+      "kepid": 2309910,
+      "ok": false,
+      "error": "No columns to parse from file; No columns to parse from file"
+    },
+    {
+      "kepid": 9665503,
+      "ok": true,
+      "n_points": 9213,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC009665503.csv.gz",
+      "files": "kplr009665503-2009166043257_llc.fits;kplr009665503-2009259160929_llc.fits;kplr009665503-2009350155506_llc.fits",
+      "span_days": 217.9842943670883
+    },
+    {
+      "kepid": 5903301,
+      "ok": true,
+      "n_points": 11500,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC005903301.csv.gz",
+      "files": "kplr005903301-2009350155506_llc.fits;kplr005903301-2010078095331_llc.fits;kplr005903301-2010174085026_llc.fits",
+      "span_days": 277.38550445031433
+    },
+    {
+      "kepid": 7094486,
+      "ok": true,
+      "n_points": 9083,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007094486.csv.gz",
+      "files": "kplr007094486-2009166043257_llc.fits;kplr007094486-2009259160929_llc.fits;kplr007094486-2009350155506_llc.fits",
+      "span_days": 217.98237528693426
+    },
+    {
+      "kepid": 6129524,
+      "ok": true,
+      "n_points": 12109,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006129524.csv.gz",
+      "files": "kplr006129524-2010078095331_llc.fits;kplr006129524-2010174085026_llc.fits;kplr006129524-2010265121752_llc.fits",
+      "span_days": 276.8997376362822
+    },
+    {
+      "kepid": 7816680,
+      "ok": true,
+      "n_points": 9331,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC007816680.csv.gz",
+      "files": "kplr007816680-2009259160929_llc.fits;kplr007816680-2009350155506_llc.fits;kplr007816680-2010078095331_llc.fits",
+      "span_days": 272.43750645146065
+    },
+    {
+      "kepid": 6953219,
+      "ok": true,
+      "n_points": 9053,
+      "csv": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\data\\raw\\lightcurves\\KIC006953219.csv.gz",
+      "files": "kplr006953219-2009166043257_llc.fits;kplr006953219-2009259160929_llc.fits;kplr006953219-2009350155506_llc.fits",
+      "span_days": 217.98333084985643
+    }
+  ],
+  "seconds": 125.2
+}

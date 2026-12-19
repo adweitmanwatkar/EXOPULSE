@@ -1,0 +1,388 @@
+{
+  "model_name": "exopulse-hybrid-cnn",
+  "model_version": "2.0.0",
+  "trained_at": "2026-12-19T12:41:02.507246+00:00",
+  "artifact": "exopulse_hybrid_cnn.keras",
+  "framework": "TensorFlow / Keras",
+  "architecture_summary": [
+    {
+      "layer": "Input A: light_curve",
+      "detail": "512 x 1 phase-folded, normalised flux",
+      "branch": "cnn"
+    },
+    {
+      "layer": "Conv1D",
+      "detail": "32 filters, kernel 5, same padding",
+      "branch": "cnn"
+    },
+    {
+      "layer": "BatchNormalization",
+      "detail": "Stabilises activations",
+      "branch": "cnn"
+    },
+    {
+      "layer": "ReLU + MaxPooling1D",
+      "detail": "Non-linearity, pool size 2",
+      "branch": "cnn"
+    },
+    {
+      "layer": "Conv1D",
+      "detail": "64 filters, kernel 5, same padding",
+      "branch": "cnn"
+    },
+    {
+      "layer": "BatchNormalization",
+      "detail": "Stabilises activations",
+      "branch": "cnn"
+    },
+    {
+      "layer": "ReLU + MaxPooling1D",
+      "detail": "Pool size 2",
+      "branch": "cnn"
+    },
+    {
+      "layer": "Conv1D",
+      "detail": "128 filters, kernel 3, same padding",
+      "branch": "cnn"
+    },
+    {
+      "layer": "BatchNormalization",
+      "detail": "Stabilises activations",
+      "branch": "cnn"
+    },
+    {
+      "layer": "ReLU + GlobalAveragePooling1D",
+      "detail": "128-dim curve embedding",
+      "branch": "cnn"
+    },
+    {
+      "layer": "Input B: features",
+      "detail": "20 engineered BLS, shape, variability and periodogram features",
+      "branch": "features"
+    },
+    {
+      "layer": "Dense",
+      "detail": "64 units, ReLU",
+      "branch": "features"
+    },
+    {
+      "layer": "BatchNormalization",
+      "detail": "Stabilises activations",
+      "branch": "features"
+    },
+    {
+      "layer": "Dropout",
+      "detail": "rate 0.15",
+      "branch": "features"
+    },
+    {
+      "layer": "Dense",
+      "detail": "32 units, ReLU",
+      "branch": "features"
+    },
+    {
+      "layer": "BatchNormalization",
+      "detail": "Stabilises activations",
+      "branch": "features"
+    },
+    {
+      "layer": "Concatenate",
+      "detail": "Curve embedding (128) + feature embedding (32)",
+      "branch": "fusion"
+    },
+    {
+      "layer": "Dense",
+      "detail": "64 units, ReLU",
+      "branch": "fusion"
+    },
+    {
+      "layer": "Dropout",
+      "detail": "rate 0.30",
+      "branch": "fusion"
+    },
+    {
+      "layer": "Dense",
+      "detail": "32 units, ReLU",
+      "branch": "fusion"
+    },
+    {
+      "layer": "Dense (output)",
+      "detail": "1 unit, sigmoid: P(planet candidate)",
+      "branch": "fusion"
+    }
+  ],
+  "input_shapes": {
+    "light_curve": [
+      512,
+      1
+    ],
+    "features": [
+      20
+    ]
+  },
+  "output": "sigmoid P(planet candidate); positive class = CONFIRMED planet",
+  "preprocessing_version": "exopulse-2.0",
+  "preprocessing": {
+    "clean": "drop non-finite values, sort by time, merge duplicate timestamps by median, normalise by median flux",
+    "detrend": "two-pass centred rolling median baseline, odd window 31-401 samples",
+    "bls": "astropy BoxLeastSquares on up to 1800 detrended points, periods 0.4-30 d, durations 0.04-0.2 d, objective snr",
+    "cnn_input": "phase-fold at the BLS period and transit epoch, 512 uniform phase bins, out-of-transit median removed, scaled by robust sigma, clipped to +/-8; positive = brightness deficit",
+    "feature_input": "20 engineered features, standardised with training-split mean and standard deviation, clipped to +/-12"
+  },
+  "feature_names": [
+    "bls_period_days",
+    "bls_snr",
+    "bls_depth_ppm",
+    "bls_duration_hours",
+    "transit_depth_ppm",
+    "transit_snr",
+    "n_transit_events",
+    "duty_cycle",
+    "secondary_depth_ratio",
+    "odd_even_sigma",
+    "flat_bottom_ratio",
+    "shape_v",
+    "shape_symmetry",
+    "detrended_noise_ppm",
+    "stellar_variability_ppm",
+    "flux_variance_ppm",
+    "red_noise_ratio",
+    "ls_power",
+    "ls_period_days",
+    "transit_duration_hours"
+  ],
+  "feature_definitions": {
+    "bls_period_days": {
+      "label": "BLS period",
+      "unit": "days",
+      "meaning": "Orbital period of the strongest box-shaped dip found by Box Least Squares."
+    },
+    "bls_snr": {
+      "label": "BLS S/N",
+      "unit": "sigma",
+      "meaning": "Box Least Squares detection statistic, depth divided by its uncertainty."
+    },
+    "bls_depth_ppm": {
+      "label": "BLS depth",
+      "unit": "ppm",
+      "meaning": "Depth of the best box fit relative to the out-of-transit flux."
+    },
+    "bls_duration_hours": {
+      "label": "BLS duration",
+      "unit": "hours",
+      "meaning": "Width of the box fit used at the best BLS period."
+    },
+    "transit_depth_ppm": {
+      "label": "Phase-folded depth",
+      "unit": "ppm",
+      "meaning": "Depth measured from the folded, binned light curve at mid-transit."
+    },
+    "transit_snr": {
+      "label": "Transit S/N",
+      "unit": "sigma",
+      "meaning": "Folded transit depth divided by the noise of the folded bins."
+    },
+    "n_transit_events": {
+      "label": "Transit events",
+      "unit": "count",
+      "meaning": "Number of distinct transit epochs with data at the BLS period."
+    },
+    "duty_cycle": {
+      "label": "Duty cycle",
+      "unit": "fraction",
+      "meaning": "Transit duration divided by orbital period."
+    },
+    "secondary_depth_ratio": {
+      "label": "Secondary depth ratio",
+      "unit": "ratio",
+      "meaning": "Depth near phase 0.5 divided by the primary depth. Eclipsing binaries often have a secondary eclipse."
+    },
+    "odd_even_sigma": {
+      "label": "Odd/even mismatch",
+      "unit": "sigma",
+      "meaning": "Significance of the depth difference between odd and even transits. A large value suggests an eclipsing binary at double the detected period."
+    },
+    "flat_bottom_ratio": {
+      "label": "Flat-bottom ratio",
+      "unit": "ratio",
+      "meaning": "Central depth divided by the deepest point of the folded profile. A flat (U-shaped) transit approaches 1; a V shape is lower."
+    },
+    "shape_v": {
+      "label": "V-shape score",
+      "unit": "ratio",
+      "meaning": "Mean depth near the transit edges divided by the central depth. Larger values describe a more V-shaped dip."
+    },
+    "shape_symmetry": {
+      "label": "Asymmetry",
+      "unit": "ratio",
+      "meaning": "Difference between the left and right halves of the folded dip, divided by depth."
+    },
+    "detrended_noise_ppm": {
+      "label": "Noise sigma",
+      "unit": "ppm",
+      "meaning": "Robust scatter (MAD x 1.4826) of the detrended flux."
+    },
+    "stellar_variability_ppm": {
+      "label": "Stellar variability",
+      "unit": "ppm",
+      "meaning": "Robust scatter of the slow baseline removed by detrending. It tracks starspot and rotation variability."
+    },
+    "flux_variance_ppm": {
+      "label": "Flux variance",
+      "unit": "ppm",
+      "meaning": "Standard deviation of the normalised flux before detrending."
+    },
+    "red_noise_ratio": {
+      "label": "Red-noise ratio",
+      "unit": "ratio",
+      "meaning": "Scatter of 1-hour binned residuals divided by the white-noise expectation. Values above 1 mean correlated noise."
+    },
+    "ls_power": {
+      "label": "Lomb-Scargle power",
+      "unit": "fraction",
+      "meaning": "Peak of the Lomb-Scargle periodogram of the raw normalised flux. Strong periodicity can be rotation or a binary."
+    },
+    "ls_period_days": {
+      "label": "Lomb-Scargle period",
+      "unit": "days",
+      "meaning": "Period at the peak of the Lomb-Scargle periodogram."
+    },
+    "transit_duration_hours": {
+      "label": "Measured duration",
+      "unit": "hours",
+      "meaning": "Full width at half depth of the folded transit profile."
+    }
+  },
+  "feature_mean": [
+    8.893808364868164,
+    92.55701446533203,
+    43406.6796875,
+    3.1046812534332275,
+    49210.13671875,
+    26.125307083129883,
+    29.085105895996094,
+    0.0539652556180954,
+    0.2169741839170456,
+    4.812245845794678,
+    0.49969497323036194,
+    0.5013766884803772,
+    0.07503318041563034,
+    3985.768310546875,
+    28969.9140625,
+    34219.22265625,
+    1.276406168937683,
+    0.6167902946472168,
+    193.76736450195312,
+    4.554542541503906
+  ],
+  "feature_scale": [
+    7.882845878601074,
+    320.9168701171875,
+    86276.0625,
+    1.4357421398162842,
+    102662.5703125,
+    93.52999114990234,
+    32.07028579711914,
+    0.05105734243988991,
+    0.7736536860466003,
+    10.5459623336792,
+    0.45113271474838257,
+    0.3369215428829193,
+    0.1195564717054367,
+    7051.64794921875,
+    42269.21484375,
+    29196.0234375,
+    0.14786192774772644,
+    0.24171864986419678,
+    80.80013275146484,
+    2.5380911827087402
+  ],
+  "threshold": 0.49,
+  "threshold_default": 0.5,
+  "threshold_selection": "validation F1",
+  "temperature": 4.999972084192529,
+  "loss": "binary_crossentropy",
+  "optimizer": "Adam",
+  "learning_rate_initial": 0.001,
+  "class_weight": {
+    "0": 0.94,
+    "1": 1.0681818181818181
+  },
+  "seed": 42,
+  "epochs_requested": 30,
+  "epochs_run": 13,
+  "best_epoch": 3,
+  "dataset": {
+    "source": "NASA Exoplanet Archive cumulative KOI table + NASA MAST Kepler light curves",
+    "n_samples": 70,
+    "n_targets": 70,
+    "class_counts": {
+      "planet_candidate": 35,
+      "false_positive": 35
+    },
+    "label_mapping": {
+      "CONFIRMED": 1,
+      "FALSE POSITIVE": 0,
+      "CANDIDATE": "excluded"
+    },
+    "splits": {
+      "grouped_by": "target_id",
+      "n_train_targets": 47,
+      "n_validation_targets": 9,
+      "n_test_targets": 14
+    }
+  },
+  "test_metrics_summary": {
+    "accuracy": 0.5714285714285714,
+    "balanced_accuracy": 0.5714285714285714,
+    "precision": 0.5384615384615384,
+    "recall": 1.0,
+    "f1": 0.7,
+    "roc_auc": 0.6326530612244898,
+    "pr_auc": 0.7014739229024942,
+    "confusion_matrix": [
+      [
+        1,
+        6
+      ],
+      [
+        0,
+        7
+      ]
+    ],
+    "n": 14,
+    "class_counts": {
+      "false_positive": 7,
+      "planet_candidate": 7
+    }
+  },
+  "validation_metrics_summary": {
+    "accuracy": 0.7777777777777778,
+    "precision": 0.8333333333333334,
+    "recall": 0.8333333333333334,
+    "f1": 0.8333333333333334,
+    "roc_auc": 0.7222222222222223,
+    "confusion_matrix": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "n": 9
+  },
+  "reports": {
+    "evaluation": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\reports\\evaluation.json",
+    "training_history": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\reports\\training_history.json",
+    "feature_importance": "C:\\Users\\Tanisq\\OneDrive\\Desktop\\exoplanet\\backend\\reports\\feature_importance.json"
+  },
+  "limitations": [
+    "Small target-level sample from Kepler long-cadence data; metrics have wide uncertainty.",
+    "False positives are dominated by eclipsing binaries flagged in the KOI table.",
+    "The model classifies transit-like signals; it does not confirm planets.",
+    "Threshold and temperature come from a small validation split."
+  ]
+}
